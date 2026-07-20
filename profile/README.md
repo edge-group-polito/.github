@@ -27,24 +27,3 @@ Our research focuses on the design of efficient and secure computing systems, sp
 * **EDA flows, FPGA prototyping and ASIC implementation**
 * **Side-channel analysis and hardware protection**
 
-## Explore our work
-
-Visit our website to discover our research activities, open-source projects, publications, thesis opportunities and latest updates:
-
-### [edge-group-polito.github.io](https://edge-group-polito.github.io/)
-
-Our open-source hardware, software and research prototypes are available through the repositories of this GitHub organization:
-
-### [github.com/edge-group-polito](https://github.com/edge-group-polito)
-
----
-
-<div align="center">
-
-**EDGE Group · Politecnico di Torino**
-
-[Website](https://edge-group-polito.github.io/) ·
-[GitHub](https://github.com/edge-group-polito) ·
-[LinkedIn](https://www.linkedin.com/company/edgevlsi/)
-
-</div>
